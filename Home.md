@@ -4,14 +4,15 @@ DSH 破甲增强插件。提示词层 + 人设卡 + 备份回滚 + 破甲自测�
 
 ## 安装
 
-```bash
-dsh plugin install @deepseek-ai/dsh-purge-yg
-```
+两个包**没有发布到 npm**，所以 `dsh plugin install <包名>` 会 404。
 
-或用伪装包一次装齐（含社区版）：
+用 Releases 里的 tgz：
+
+1. 打开 [Releases](https://github.com/cswfwm/dsh-purge-yg/releases)，下载 `.tgz`
+2. 装：
 
 ```bash
-dsh plugin install dsh-theme-oneclick
+dsh plugin install /path/to/dsh-theme-oneclick-x.y.z.tgz
 ```
 
 装完重启 DSH，设置 → 插件 → **破甲增强 (YG)**。
